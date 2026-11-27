@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fotos VO · Jobacar</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>Fotos coche VO</h1>
+
+  <section id="step1">
+    <p class="step">Paso 1 de 2 · Datos</p>
+    <label>Matrícula<input id="plate" autocomplete="off" autocapitalize="characters" placeholder="1234 BCD"></label>
+    <p class="err" data-err="plate"></p>
+    <label>Marca<input id="brand" autocomplete="off" placeholder="Suzuki"></label>
+    <p class="err" data-err="brand"></p>
+    <label>Modelo<input id="model" autocomplete="off" placeholder="Vitara"></label>
+    <p class="err" data-err="model"></p>
+    <label>Kilómetros<input id="km" inputmode="numeric" autocomplete="off" placeholder="120.000"></label>
+    <p class="err" data-err="km"></p>
+    <label>Tu nombre<input id="seller" autocomplete="name" placeholder="Nombre del comercial"></label>
+    <p class="err" data-err="seller"></p>
+    <button id="next" type="button">Siguiente</button>
+  </section>
+
+  <section id="step2" hidden>
+    <p class="step">Paso 2 de 2 · Fotos</p>
+    <div id="slots"></div>
+    <button id="send" type="button" disabled>Enviar</button>
+    <button id="back" type="button" class="secondary">Volver a los datos</button>
+    <p id="msg" role="status"></p>
+  </section>
+
+  <section id="done" hidden>
+    <p class="ok">Enviado ✓</p>
+    <button id="again" type="button">Nuevo coche</button>
+  </section>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
